@@ -1,0 +1,1 @@
+/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/advanced_app.dir/link.d CMakeFiles/advanced_app.dir/src/main.cpp.o -o advanced_app  libadvanced_lib.a

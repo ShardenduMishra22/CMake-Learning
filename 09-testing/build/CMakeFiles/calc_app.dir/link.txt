@@ -1,0 +1,1 @@
+/bin/c++ -Wl,--dependency-file=CMakeFiles/calc_app.dir/link.d CMakeFiles/calc_app.dir/app/main.cpp.o -o calc_app  libcalculator.a

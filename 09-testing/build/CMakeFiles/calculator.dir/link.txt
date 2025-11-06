@@ -1,0 +1,2 @@
+/bin/ar qc libcalculator.a CMakeFiles/calculator.dir/src/calculator.cpp.o
+/bin/ranlib libcalculator.a

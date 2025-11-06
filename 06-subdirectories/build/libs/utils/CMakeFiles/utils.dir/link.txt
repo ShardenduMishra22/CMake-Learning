@@ -1,0 +1,2 @@
+/bin/ar qc libutils.a CMakeFiles/utils.dir/src/string_helper.cpp.o
+/bin/ranlib libutils.a

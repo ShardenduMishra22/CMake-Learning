@@ -1,0 +1,4 @@
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/04-static-library/build/CMakeFiles/mathlib.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/04-static-library/build/CMakeFiles/calculator.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/04-static-library/build/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/04-static-library/build/CMakeFiles/rebuild_cache.dir

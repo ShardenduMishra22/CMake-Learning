@@ -1,0 +1,4 @@
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/08-custom-commands/build/CMakeFiles/custom_app.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/08-custom-commands/build/CMakeFiles/generate_report.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/08-custom-commands/build/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/08-custom-commands/build/CMakeFiles/rebuild_cache.dir

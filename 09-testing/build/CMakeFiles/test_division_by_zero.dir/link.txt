@@ -1,0 +1,1 @@
+/bin/c++ -Wl,--dependency-file=CMakeFiles/test_division_by_zero.dir/link.d CMakeFiles/test_division_by_zero.dir/tests/test_basic.cpp.o -o test_division_by_zero  libcalculator.a

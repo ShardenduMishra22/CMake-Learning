@@ -1,0 +1,2 @@
+/bin/ar qc libadvanced_lib.a CMakeFiles/advanced_lib.dir/src/utils.cpp.o
+/bin/ranlib libadvanced_lib.a

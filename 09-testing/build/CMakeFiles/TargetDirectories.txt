@@ -1,0 +1,8 @@
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/calculator.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/calc_app.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/test_basic.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/test_advanced.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/test_division_by_zero.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/test.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/09-testing/build/CMakeFiles/rebuild_cache.dir

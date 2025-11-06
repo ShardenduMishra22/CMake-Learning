@@ -1,0 +1,1 @@
+/bin/c++ -Wl,--dependency-file=CMakeFiles/logger_app.dir/link.d CMakeFiles/logger_app.dir/app/main.cpp.o -o logger_app  -Wl,-rpath,/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/05-shared-library/build liblogger.so.1.0.0

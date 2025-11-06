@@ -1,0 +1,1 @@
+/bin/c++ -Wl,--dependency-file=CMakeFiles/calculator.dir/link.d CMakeFiles/calculator.dir/main.cpp.o CMakeFiles/calculator.dir/power.cpp.o CMakeFiles/calculator.dir/math_functions.cpp.o -o calculator

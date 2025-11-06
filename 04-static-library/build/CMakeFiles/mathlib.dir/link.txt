@@ -1,0 +1,2 @@
+/bin/ar qc libmathlib.a CMakeFiles/mathlib.dir/mathlib/src/math_operations.cpp.o
+/bin/ranlib libmathlib.a

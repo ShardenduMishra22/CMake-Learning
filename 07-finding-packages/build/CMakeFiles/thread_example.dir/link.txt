@@ -1,0 +1,1 @@
+/bin/c++ -Wl,--dependency-file=CMakeFiles/thread_example.dir/link.d CMakeFiles/thread_example.dir/src/main.cpp.o -o thread_example

@@ -1,0 +1,11 @@
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/CMakeFiles/rebuild_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/libs/math/CMakeFiles/math.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/libs/math/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/libs/math/CMakeFiles/rebuild_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/libs/utils/CMakeFiles/utils.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/libs/utils/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/libs/utils/CMakeFiles/rebuild_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/app/CMakeFiles/calculator.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/app/CMakeFiles/edit_cache.dir
+/home/mishrashardendu22/Coding_Stuff_Fedora/Dev/Personal-Project/CMake/06-subdirectories/build/app/CMakeFiles/rebuild_cache.dir
